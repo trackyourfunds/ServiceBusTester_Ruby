@@ -1,0 +1,59 @@
+{
+  "amount": 100,
+  "provider_account_id": "",
+  "payout_id": "12345",
+  "previous_transfer_id": null,
+  "synced_at": "2025-01-01T00:00:00Z",
+  "transacted_at": "2025-01-01T00:00:00Z",
+  "cart_id": "",
+  "cart_item_id": "",
+  "store_item_id": "",
+  "payment_method": "credit_card",
+  "fee": 0,
+  "total": 100,
+  "total_to_cause": 100,
+  "quantity": 1,
+  "processing_fees": "pass_on_fees",
+  "item_type": "default",
+  "shop_to_give": false,
+  "pos": false,
+  "product_fundraiser": false,
+  "price": 100,
+  "account_code": "",
+  "account_code_id": "",
+  "account_code_name": "",
+  "cause_id": "",
+  "transfer": true,
+  "reversal": false,
+  "uuid": "GBUUID",
+  "cause": {
+    "name": "Test_Cause",
+    "unit_type": "",
+    "provider_account_id": "",
+    "uuid": "",
+    "created_at": "2025-01-01T00:00:00Z",
+    "updated_at": "2025-01-01T00:00:00Z"
+  },
+  "provider_created_at": "2025-01-01T00:00:00Z",
+  "created_at": "2025-01-01T00:00:00Z",
+  "updated_at": "2025-01-01T00:00:00Z",
+  "payout": null,
+  "store_item": {
+    "name": "",
+    "cause_id": "",
+    "categories": [
+      {
+        "name": "",
+        "uuid": ""
+      }
+    ],
+    "price": 0,
+    "type": "StoreItems::Item",
+    "uuid": "",
+    "created_at": "2025-01-01T00:00:00Z",
+    "updated_at": "2025-01-01T00:00:00Z"
+  },
+  "fee_passed_on": 0,
+  "fee_absorbed": 0,
+  "fee_obligation": 0
+}
